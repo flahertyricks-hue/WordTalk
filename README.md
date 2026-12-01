@@ -25,7 +25,7 @@ WordTalk 以掌机为界面隐喻，通过转盘和中央按键组织主要操�
 
 | 首次启动 | 首页 | 阅读 |
 | --- | --- | --- |
-| ![首次启动](docs/screenshots/01-first-run.png) | ![首页](docs/screenshots/02-home.png) | ![阅读](docs/screenshots/03-reading.png) |
+| <img src="docs/screenshots/01-first-run.png" width="240" alt="首次启动"> | <img src="docs/screenshots/02-home.png" width="240" alt="首页"> | <img src="docs/screenshots/03-reading.png" width="240" alt="阅读"> |
 
 应用采用统一的深色界面与单一配色方案，不提供主题切换。
 
