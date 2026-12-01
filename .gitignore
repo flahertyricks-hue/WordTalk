@@ -1,0 +1,29 @@
+*.iml
+.gradle
+.kotlin/
+/local.properties
+local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+app/schemas
+
+# build & logs
+*.log
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# local signing material — never commit
+/keystore
+/keystore.properties
+*.jks
+*.keystore
+
+# local Android SDK path
+local.properties

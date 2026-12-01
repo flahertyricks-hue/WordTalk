@@ -1,0 +1,9 @@
+# 复制为 local.properties 后填写；不要提交到版本库
+# Android SDK 路径
+sdk.dir=/path/to/Android/sdk
+
+# Azure 语音 中国区（世纪互联）
+# 不填也能跑：会自动退到端上核对（不评发音）
+AZURE_SPEECH_KEY=
+AZURE_SPEECH_REGION=chinaeast2
+AZURE_SPEECH_ENDPOINT=wss://chinaeast2.stt.speech.azure.cn/speech/recognition/conversation/cognitiveservices/v1

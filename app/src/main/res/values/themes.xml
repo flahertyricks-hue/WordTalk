@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WordTalk" parent="android:Theme.Material.NoActionBar">
+        <!-- 窗口底色先用纯黑，避免冷启动闪白；运行起来后由 MainActivity 换成当前外观的底色 -->
+        <item name="android:windowBackground">@color/brand_bg</item>
+        <!-- 状态栏/导航栏保持透明，露出窗口底色，深浅两套才不会出现一条黑边 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>

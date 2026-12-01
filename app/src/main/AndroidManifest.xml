@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 只申请「震动」这一个普通权限（安装即授予，不弹窗）：
+         不录音、不联网、不读通讯录、不取位置。
+         朗读走系统 TTS 服务，只需要 queries 声明，不需要任何权限。 -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <!-- 震动反馈：普通权限，安装即授予，不需要运行时申请 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- 读单词：跟读要录音。运行时申请，只在用户点「读」时弹一次 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- 联网：只为跟读识别（系统引擎缺离线包时）与连通性自检。
+         不上传学习数据、不做账号、不发埋点 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:name=".WordTalkApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WordTalk">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WordTalk"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
